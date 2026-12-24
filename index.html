@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy &amp; Account Deletion — مِش سالك | Mesh Salek</title>
+  <meta name="description" content="Official Privacy Policy and Google Play Account &amp; Data Deletion Policy for مِش سالك — Mesh Salek (com.meshsalek.app)." />
+  <style>
+    :root {
+      --bg: #0B0F19;
+      --surface: #151E32;
+      --surface-alt: #0E1525;
+      --border: #25324D;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --accent: #FF6B2B;
+      --accent-soft: rgba(255, 107, 43, 0.14);
+      --green: #10B981;
+      --green-soft: rgba(16, 185, 129, 0.14);
+      --danger: #F43F5E;
+      --danger-soft: rgba(244, 63, 94, 0.14);
+      --hero-grad: linear-gradient(135deg, #151E32 0%, #0E1525 100%);
+      --body-text: #E2E8F0;
+    }
+
+    body.light {
+      --bg: #F2F6FF;
+      --surface: #FFFFFF;
+      --surface-alt: #EEF3FB;
+      --border: #DCE6F7;
+      --text: #0F172A;
+      --muted: #475569;
+      --accent: #FF6B2B;
+      --accent-soft: rgba(255, 107, 43, 0.12);
+      --green: #059669;
+      --green-soft: rgba(16, 185, 129, 0.12);
+      --danger: #E11D48;
+      --danger-soft: rgba(244, 63, 94, 0.10);
+      --hero-grad: linear-gradient(135deg, #FFFFFF 0%, #EEF3FB 100%);
+      --body-text: #1E293B;
+    }
+
+    .hidden-lang {
+      display: none !important;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", "Readex Pro", Tahoma, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 24px 16px 64px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: var(--hero-grad);
+      border: 2px solid var(--border);
+      border-top: 5px solid var(--accent);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(255, 107, 43, 0.45);
+      border-radius: 999px;
+      padding: 4px 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-size: clamp(1.6rem, 3.6vw, 2.3rem);
+      font-weight: 800;
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin-bottom: 18px;
+    }
+
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .nav-pills a,
+    .nav-pills button {
+      cursor: pointer;
+      font-family: inherit;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 16px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      transition: border-color 0.2s ease, transform 0.15s ease, background 0.2s ease;
+    }
+
+    .nav-pills a:hover,
+    .nav-pills button:hover {
+      border-color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .nav-pills a.primary,
+    .nav-pills button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #0B0F19;
+    }
+
+    .section-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .rtl {
+      direction: rtl;
+      text-align: right;
+    }
+
+    .lang-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 14px;
+      margin-bottom: 20px;
+    }
+
+    .lang-header h2 {
+      font-size: 1.45rem;
+      color: var(--accent);
+    }
+
+    .meta-tag {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--surface-alt);
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      color: var(--text);
+      margin-top: 22px;
+      margin-bottom: 8px;
+    }
+
+    p {
+      color: var(--body-text);
+      margin-bottom: 10px;
+      font-size: 0.97rem;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px 22px;
+      color: var(--body-text);
+      font-size: 0.96rem;
+    }
+
+    .rtl ul, .rtl ol {
+      margin: 8px 22px 14px 0;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .callout {
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 16px 0;
+      border: 1.5px solid var(--green);
+      background: var(--green-soft);
+    }
+
+    .callout.danger {
+      border-color: var(--danger);
+      background: var(--danger-soft);
+    }
+
+    .callout strong {
+      display: block;
+      margin-bottom: 6px;
+      font-size: 1rem;
+    }
+
+    .delete-box {
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.12), rgba(255, 107, 43, 0.10));
+      border: 2px solid var(--accent);
+      border-radius: 20px;
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .delete-box h2 {
+      color: var(--accent);
+      font-size: 1.45rem;
+      margin-bottom: 12px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .method-card {
+      background: var(--surface-alt);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+
+    .method-card h4 {
+      color: var(--accent);
+      margin-bottom: 8px;
+      font-size: 1.02rem;
+    }
+
+    a {
+      color: #FF854D;
+    }
+
+    code {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 2px 6px;
+      font-size: 0.88rem;
+      color: #FFBE0B;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge">OFFICIAL LEGAL &amp; PRIVACY NOTICE • com.meshsalek.app</div>
+      <h1>مِش سالك — Mesh Salek</h1>
+      <p class="subtitle">
+        Privacy Policy &amp; Account / Data Deletion Instructions (English &amp; العربية) &bull; Effective Date: December 2026
+      </p>
+      <nav class="nav-pills" aria-label="Page sections">
+        <button type="button" id="btn-lang-both" class="active" onclick="setLang('both')">EN + عربي</button>
+        <button type="button" id="btn-lang-en" onclick="setLang('en')">English Only</button>
+        <button type="button" id="btn-lang-ar" onclick="setLang('ar')">عربي فقط</button>
+        <button type="button" id="btn-theme" onclick="toggleTheme()">☀️ Light / Dark</button>
+        <a href="#delete-account" class="primary">Delete Account / امسح حسابي</a>
+      </nav>
+    </header>
+
+    <!-- ENGLISH PRIVACY POLICY -->
+    <section id="privacy-en" class="section-card" lang="en">
+      <div class="lang-header">
+        <h2>Privacy Policy (English)</h2>
+        <span class="meta-tag">App: Mesh Salek • Package: com.meshsalek.app</span>
+      </div>
+
+      <p>
+        <strong>Mesh Salek (مِش سالك)</strong> respects your privacy and is committed to protecting your personal data.
+        This Privacy Policy explains what information is collected when you use our mobile application, how it is used,
+        how your private photos stay exclusively on your device, and how you can permanently delete your account and data.
+      </p>
+
+      <h3>1. Data We Collect &amp; How It Is Used</h3>
+      <p>To enable private invite-only squads, real-time sync, and expense splitting, we collect only the following data via <strong>Firebase Authentication</strong> and <strong>Google Cloud Firestore</strong>:</p>
+      <ul>
+        <li><strong>Account Information:</strong> Your Display Name, Email Address, and unique Firebase User ID (UID) via Email/Password or Google Sign-In.</li>
+        <li><strong>Optional Settlement Details:</strong> Only if you voluntarily add them in your profile, your Egyptian mobile wallet phone number (e.g., Vodafone/Etisalat/Orange/WE Cash) or InstaPay handle, used solely to help your squad members settle debts faster.</li>
+        <li><strong>Squad Activity Data:</strong> Private squad names, invite codes, member display names, bill splits, food orders, debt ledger entries, and custom dare wheel items shared only with members of your private squad.</li>
+        <li><strong>Advertising &amp; Device Identifiers:</strong> Advertising ID and basic device/diagnostic metadata collected by <strong>Google AdMob</strong> to display Native and Interstitial ads.</li>
+      </ul>
+      <p>
+        <strong>Financial Disclaimer:</strong> Mesh Salek is strictly an expense calculator and IOU ledger. We do <em>not</em> collect credit card numbers, bank credentials, or payment transactions, and we never process or hold funds.
+      </p>
+
+      <div class="callout">
+        <strong>2. 100% On-Device Private Photos Guarantee (Taghfeelat Vault)</strong>
+        All photos and memories saved inside the Taghfeelat Vault are stored <strong>100% locally on your device only</strong> and can be locked with Biometrics or a local PIN.
+        Photos are <strong>NEVER uploaded</strong> to our servers, Firebase Storage, or Cloud Firestore (and cloud prank/photo paths are explicitly denied at the database security rules level).
+        When you delete a photo, clear app data, or delete/log out of your account, local vault photos are physically removed from your device. External sharing (such as WhatsApp) happens only when you explicitly tap Share.
+      </div>
+
+      <h3>3. Third-Party Services</h3>
+      <p>Mesh Salek uses trusted Google services that process data under their own privacy policies:</p>
+      <ul>
+        <li>
+          <strong>Firebase (Authentication &amp; Cloud Firestore)</strong> — Account management and real-time squad synchronization:
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
+        </li>
+        <li>
+          <strong>Google AdMob</strong> — Serving Native and Interstitial advertisements:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+          &amp; <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>
+        </li>
+      </ul>
+
+      <h3>4. Data Security</h3>
+      <p>
+        All cloud communications are encrypted in transit via HTTPS/TLS (Android cleartext traffic is strictly disabled).
+        Passwords and Vault PINs are never stored in plain text in Cloud Firestore. Access to squad data is strictly enforced
+        by server-side Firestore Security Rules limited exclusively to authenticated members of each squad.
+      </p>
+
+      <h3>5. Children's Privacy (13+)</h3>
+      <p>
+        Mesh Salek is intended for users aged <strong>13 and older</strong>. We do not knowingly collect personal information
+        from children under 13. If you believe a child under 13 has provided personal data, please contact us immediately at
+        <a href="mailto:sagedryan775@gmail.com">sagedryan775@gmail.com</a> so we can promptly delete it.
+      </p>
+
+      <h3>6. Contact Us</h3>
+      <p>
+        If you have any questions regarding this Privacy Policy or your data, contact the developer at:
+        <strong><a href="mailto:sagedryan775@gmail.com">sagedryan775@gmail.com</a></strong>
+      </p>
+    </section>
+
+    <!-- ARABIC PRIVACY POLICY -->
+    <section id="privacy-ar" class="section-card rtl" lang="ar">
+      <div class="lang-header">
+        <h2>سياسة الخصوصية (العربية)</h2>
+        <span class="meta-tag">التطبيق: مِش سالك • com.meshsalek.app</span>
+      </div>
+
+      <p>
+        تطبيق <strong>«مِش سالك — Mesh Salek»</strong> يحترم خصوصيتك ويلتزم بحماية بياناتك الشخصية.
+        توضح هذه السياسة البيانات التي يتم جمعها عند استخدام التطبيق، وكيفية استخدامها، وضمان بقاء صورك الخاصة على جهازك فقط،
+        وكيفية حذف حسابك وبياناتك نهائياً في أي وقت.
+      </p>
+
+      <h3>1. البيانات التي نجمعها وكيف نستخدمها</h3>
+      <p>لتشغيل الشلل الخاصة والمزامنة اللحظية وتقسيم الحسابات، نجمع فقط البيانات التالية عبر <strong>Firebase Authentication</strong> و<strong>Cloud Firestore</strong>:</p>
+      <ul>
+        <li><strong>بيانات الحساب:</strong> الاسم، البريد الإلكتروني، ومعرّف المستخدم الفريد (UID) عند التسجيل بالإيميل أو حساب جوجل.</li>
+        <li><strong>بيانات التحويل الاختيارية:</strong> فقط إذا قمت بإضافتها باختيارك في ملفك الشخصي، مثل رقم المحفظة الإلكترونية (فودافون/اتصالات/أورنج/وي كاش) أو حساب إنستاباي (InstaPay) لتسهيل عرضها لأعضاء شلتك عند تصفية الحسابات.</li>
+        <li><strong>بيانات نشاط الشلة:</strong> أسماء الشلل الخاصة، أكواد الدعوة، أسماء الأعضاء، تقسيم الطلبات والفواتير، دفتر الشكك، وعقابات العجلة المخصصة داخل شلتك الخاصة فقط.</li>
+        <li><strong>معرّفات الإعلانات والأجهزة:</strong> معرّف الإعلانات (Advertising ID) وبيانات تشخيصية أساسية تجمعها خدمة <strong>Google AdMob</strong> لعرض الإعلانات (Native &amp; Interstitial).</li>
+      </ul>
+      <p>
+        <strong>تنبيه مالي مهم:</strong> تطبيق «مِش سالك» هو أداة حسابية ودفتر ديون فقط، ولا يجمع أي بيانات بطاقات بنكية أو حسابات بنكية، ولا ينفّذ أي تحويلات مالية أو يحتفظ بأموال.
+      </p>
+
+      <div class="callout">
+        <strong>2. ضمان الخصوصية الكاملة 100% على جهازك (خزنة التغفيلات)</strong>
+        جميع الصور والذكريات المحفوظة داخل «خزنة التغفيلات» تُحفظ <strong>محلياً بنسبة 100% على جهازك فقط</strong> ويمكن قفلها بالبصمة أو بكود سري.
+        هذه الصور <strong>لا تُرفع أبداً</strong> إلى أي سيرفر أو سحابة (وقواعد أمان قاعدة البيانات تمنع رفعها نهائياً).
+        عند حذف أي صورة أو تسجيل الخروج أو حذف حسابك، يتم مسح صور الخزنة فعلياً من جهازك. مشاركة أي صورة عبر واتساب تتم فقط باختيارك الصريح.
+      </div>
+
+      <h3>3. خدمات الطرف الثالث</h3>
+      <p>يعتمد التطبيق على خدمات جوجل الموثوقة وفقاً لسياسات الخصوصية الرسمية الخاصة بها:</p>
+      <ul>
+        <li>
+          <strong>Firebase (Authentication &amp; Cloud Firestore):</strong> لإدارة الحسابات والمزامنة اللحظية —
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Firebase</a>
+        </li>
+        <li>
+          <strong>Google AdMob:</strong> لعرض الإعلانات داخل التطبيق —
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>
+        </li>
+      </ul>
+
+      <h3>4. أمان البيانات</h3>
+      <p>
+        جميع الاتصالات السحابية مشفّرة بالكامل أثناء النقل عبر HTTPS/TLS، كما أن كلمات المرور وأكواد الخزنة لا تُحفظ كنص مكشوف في السحابة،
+        والوصول لبيانات الشلة مقصور حصرياً على أعضائها الموثّقين عبر قواعد أمان Firestore.
+      </p>
+
+      <h3>5. خصوصية الأطفال (13 عاماً فأكثر)</h3>
+      <p>
+        التطبيق موجّه للمستخدمين بعمر <strong>13 عاماً فأكثر</strong> فقط. لا نجمع عن قصد بيانات أي طفل دون 13 عاماً،
+        وفي حال تبين وجود بيانات لطفل دون هذا السن يرجى مراسلتنا فوراً على
+        <a href="mailto:sagedryan775@gmail.com">sagedryan775@gmail.com</a> لحذفها فوراً.
+      </p>
+
+      <h3>6. تواصل معنا</h3>
+      <p>
+        لأي استفسار بخصوص الخصوصية أو البيانات الشخصية، تواصل مع المطور عبر البريد الإلكتروني:
+        <strong><a href="mailto:sagedryan775@gmail.com">sagedryan775@gmail.com</a></strong>
+      </p>
+    </section>
+
+    <!-- DEDICATED GOOGLE PLAY ACCOUNT & DATA DELETION SECTION -->
+    <section id="delete-account" class="delete-box">
+      <h2>Account &amp; Data Deletion Policy — سياسة حذف الحساب والبيانات</h2>
+      <p>
+        In compliance with Google Play's Account Deletion Policy, <strong>Mesh Salek (مِش سالك)</strong> gives you
+        full control to permanently delete your account and associated personal data at any time through two methods:
+      </p>
+
+      <div class="grid-2">
+        <div class="method-card">
+          <h4>Option 1: Instant In-App Deletion (Recommended)</h4>
+          <ol>
+            <li>Open <strong>Mesh Salek (مِش سالك)</strong> and sign in to your account.</li>
+            <li>Go to the <strong>Profile / حسابي</strong> tab.</li>
+            <li>Tap <strong>Delete Account / امسح حسابي</strong> and confirm.</li>
+            <li>Your Firebase Auth account, cloud profile, account index, direct invitations, squad memberships, and local device cache/vault files are deleted immediately.</li>
+          </ol>
+        </div>
+
+        <div class="method-card">
+          <h4>Option 2: Web / Email Deletion Request</h4>
+          <p>If you uninstalled the app or cannot sign in, request permanent deletion by email:</p>
+          <ul>
+            <li>Send an email to <a href="mailto:sagedryan775@gmail.com?subject=Mesh%20Salek%20Account%20Deletion%20Request"><strong>sagedryan775@gmail.com</strong></a></li>
+            <li>Subject: <code>Mesh Salek Account Deletion Request</code></li>
+            <li>Include the <strong>registered email address</strong> of your Mesh Salek account.</li>
+            <li>All account data is verified and permanently deleted within <strong>7 days</strong>.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout danger" style="margin-top: 18px;">
+        <strong>Exact Data Deleted Upon Account Deletion / البيانات التي يتم حذفها نهائياً:</strong>
+        <ul>
+          <li><strong>Deleted permanently:</strong> Firebase Authentication credentials &amp; UID, user profile document (<code>/users/{uid}</code> including Name, Email, optional Wallet Phone &amp; InstaPay handle), account lookup entry (<code>/user_auth_index</code>), pending invitations, your linked member records across squads, and all local Hive storage &amp; on-device Taghfeelat Vault photos (when deleted in-app).</li>
+          <li><strong>Retention period:</strong> Instant deletion when using in-app deletion; completed within a maximum of <strong>7 days</strong> for email requests. Zero personal profile data is retained after deletion.</li>
+        </ul>
+      </div>
+
+      <div class="rtl" lang="ar" style="margin-top: 16px; border-top: 1px solid var(--border); padding-top: 14px;">
+        <h3 style="margin-top: 0; color: var(--accent);">طريقة حذف الحساب والبيانات بالعربي:</h3>
+        <ol>
+          <li><strong>الحذف الفوري من داخل التطبيق:</strong> افتح التطبيق ➔ ادخل على <strong>حسابي (Profile)</strong> ➔ اضغط على <strong>«امسح حسابي»</strong> وأكّد الحذف ليتم مسح حسابك وبياناتك السحابية والمحلية فوراً.</li>
+          <li><strong>طلب الحذف عبر البريد الإلكتروني:</strong> إذا حذفت التطبيق، أرسل رسالة إلى <a href="mailto:sagedryan775@gmail.com"><strong>sagedryan775@gmail.com</strong></a> بعنوان <code>Mesh Salek Account Deletion Request</code> موضحاً بها البريد الإلكتروني المسجل، وسيتم حذف حسابك وكافة بياناتك الشخصية نهائياً خلال <strong>7 أيام</strong> كحد أقصى.</li>
+        </ol>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 مِش سالك — Mesh Salek (<code>com.meshsalek.app</code>) &bull; Contact:
+      <a href="mailto:sagedryan775@gmail.com">sagedryan775@gmail.com</a>
+    </footer>
+  </div>
+  <script>
+    function setLang(mode) {
+      var en = document.getElementById('privacy-en');
+      var ar = document.getElementById('privacy-ar');
+      en.classList.toggle('hidden-lang', mode === 'ar');
+      ar.classList.toggle('hidden-lang', mode === 'en');
+      ['both', 'en', 'ar'].forEach(function (k) {
+        var b = document.getElementById('btn-lang-' + k);
+        if (b) b.classList.toggle('active', k === mode);
+      });
+    }
+    function toggleTheme() {
+      document.body.classList.toggle('light');
+    }
+  </script>
+</body>
+</html>

@@ -344,7 +344,8 @@
         <li><strong>Account Information:</strong> Your Display Name, Email Address, and unique Firebase User ID (UID) via Email/Password or Google Sign-In.</li>
         <li><strong>Optional Settlement Details:</strong> Only if you voluntarily add them in your profile, your Egyptian mobile wallet phone number (e.g., Vodafone/Etisalat/Orange/WE Cash) or InstaPay handle, used solely to help your squad members settle debts faster.</li>
         <li><strong>Squad Activity Data:</strong> Private squad names, invite codes, member display names, bill splits, food orders, debt ledger entries, and custom dare wheel items shared only with members of your private squad.</li>
-        <li><strong>Advertising &amp; Device Identifiers:</strong> Advertising ID and basic device/diagnostic metadata collected by <strong>Google AdMob</strong> to display Native and Interstitial ads.</li>
+        <li><strong>Advertising &amp; Device Identifiers:</strong> Advertising ID, IP address (which can show your approximate location), ad and app interactions, and diagnostic data collected by <strong>Google AdMob</strong> to display Native and Interstitial ads, measure them and prevent fraud. The app asks for non-personalized ads only. Where the law requires it, you are asked for consent first and can change your choice in <strong>Profile &rarr; About</strong>.</li>
+        <li><strong>Notification Token:</strong> A device token created by <strong>Firebase Cloud Messaging</strong> so that the app can receive squad notifications.</li>
       </ul>
       <p>
         <strong>Financial Disclaimer:</strong> Mesh Salek is strictly an expense calculator and IOU ledger. We do <em>not</em> collect credit card numbers, bank credentials, or payment transactions, and we never process or hold funds.
@@ -361,7 +362,7 @@
       <p>Mesh Salek uses trusted Google services that process data under their own privacy policies:</p>
       <ul>
         <li>
-          <strong>Firebase (Authentication &amp; Cloud Firestore)</strong> — Account management and real-time squad synchronization:
+          <strong>Firebase (Authentication, Cloud Firestore &amp; Cloud Messaging)</strong> — Account management, real-time squad synchronization and notifications:
           <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>
         </li>
         <li>
@@ -411,7 +412,8 @@
         <li><strong>بيانات الحساب:</strong> الاسم، البريد الإلكتروني، ومعرّف المستخدم الفريد (UID) عند التسجيل بالإيميل أو حساب جوجل.</li>
         <li><strong>بيانات التحويل الاختيارية:</strong> فقط إذا قمت بإضافتها باختيارك في ملفك الشخصي، مثل رقم المحفظة الإلكترونية (فودافون/اتصالات/أورنج/وي كاش) أو حساب إنستاباي (InstaPay) لتسهيل عرضها لأعضاء شلتك عند تصفية الحسابات.</li>
         <li><strong>بيانات نشاط الشلة:</strong> أسماء الشلل الخاصة، أكواد الدعوة، أسماء الأعضاء، تقسيم الطلبات والفواتير، دفتر الشكك، وعقابات العجلة المخصصة داخل شلتك الخاصة فقط.</li>
-        <li><strong>معرّفات الإعلانات والأجهزة:</strong> معرّف الإعلانات (Advertising ID) وبيانات تشخيصية أساسية تجمعها خدمة <strong>Google AdMob</strong> لعرض الإعلانات (Native &amp; Interstitial).</li>
+        <li><strong>معرّفات الإعلانات والأجهزة:</strong> معرّف الإعلانات (Advertising ID) وعنوان IP (وقد يدل على موقعك التقريبي) والتفاعل مع الإعلانات والتطبيق وبيانات تشخيصية تجمعها خدمة <strong>Google AdMob</strong> لعرض الإعلانات (Native &amp; Interstitial) وقياسها ومنع الاحتيال. يطلب التطبيق إعلانات غير مخصصة فقط، وحيثما يشترط القانون نطلب موافقتك أولاً ويمكنك تغييرها من <strong>حسابي ← عن التطبيق</strong>.</li>
+        <li><strong>رمز الإشعارات:</strong> رمز للجهاز تنشئه خدمة <strong>Firebase Cloud Messaging</strong> حتى يستقبل التطبيق إشعارات الشلة.</li>
       </ul>
       <p>
         <strong>تنبيه مالي مهم:</strong> تطبيق «مِش سالك» هو أداة حسابية ودفتر ديون فقط، ولا يجمع أي بيانات بطاقات بنكية أو حسابات بنكية، ولا ينفّذ أي تحويلات مالية أو يحتفظ بأموال.
@@ -428,7 +430,7 @@
       <p>يعتمد التطبيق على خدمات جوجل الموثوقة وفقاً لسياسات الخصوصية الرسمية الخاصة بها:</p>
       <ul>
         <li>
-          <strong>Firebase (Authentication &amp; Cloud Firestore):</strong> لإدارة الحسابات والمزامنة اللحظية —
+          <strong>Firebase (Authentication &amp; Cloud Firestore &amp; Cloud Messaging):</strong> لإدارة الحسابات والمزامنة اللحظية والإشعارات —
           <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Firebase</a>
         </li>
         <li>
@@ -483,7 +485,7 @@
           <span class="form-link-row">Direct link: <a href="https://forms.gle/BhSVMFCxzqRxHaBr9" target="_blank" rel="noopener noreferrer">https://forms.gle/BhSVMFCxzqRxHaBr9</a></span>
           <ul>
             <li>Enter the <strong>registered email address</strong> of your Mesh Salek account.</li>
-            <li>Requests submitted via the form are verified and permanently deleted within <strong>7 days</strong> with zero personal data retained.</li>
+            <li>Requests submitted via the form are verified and your account and profile data are permanently deleted within <strong>7 days</strong>.</li>
           </ul>
         </div>
       </div>
@@ -491,8 +493,10 @@
       <div class="callout danger" style="margin-top: 18px;">
         <strong>Exact Data Deleted Upon Account Deletion / البيانات التي يتم حذفها نهائياً:</strong>
         <ul>
-          <li><strong>Deleted permanently:</strong> Firebase Authentication credentials &amp; UID, user profile document (<code>/users/{uid}</code> including Name, Email, optional Wallet Phone &amp; InstaPay handle), account lookup entry (<code>/user_auth_index</code>), pending invitations, your linked member records across squads, and all local Hive storage &amp; on-device Taghfeelat Vault photos (when deleted in-app).</li>
-          <li><strong>Retention period:</strong> Instant deletion when using in-app deletion; completed within a maximum of <strong>7 days</strong> for web form requests. Zero personal profile data is retained after deletion.</li>
+          <li><strong>Deleted permanently:</strong> Firebase Authentication credentials &amp; UID, user profile document (<code>/users/{uid}</code> including Name, Email, optional Wallet Phone &amp; InstaPay handle), account lookup entry (<code>/user_auth_index</code>), pending invitations, your member records across squads (name, email, phone and payout details), squads that have no other registered member, and all local Hive storage &amp; on-device Taghfeelat Vault photos (when deleted in-app).</li>
+          <li><strong>Retention period:</strong> Instant deletion when using in-app deletion; completed within a maximum of <strong>7 days</strong> for web form requests. Your account and profile data are not retained after deletion.</li>
+          <li><strong>Kept for the other members:</strong> Shared squad records such as past outings, debts and the activity log belong to the whole squad. They stay with the remaining members and may still show the name you used. To have your name removed from them too, write to the email address below.</li>
+          <li lang="ar" dir="rtl"><strong>يبقى لباقي الأعضاء:</strong> سجلات الشلة المشتركة مثل الخروجات السابقة والشكك وسجل النشاط ملك للشلة كلها، فتبقى مع باقي الأعضاء وقد يظهر فيها الاسم الذي استخدمته. لإزالة اسمك منها أيضاً راسلنا على البريد الإلكتروني أدناه.</li>
         </ul>
       </div>
 
@@ -501,7 +505,7 @@
         <ol>
           <li><strong>الحذف الفوري من داخل التطبيق:</strong> افتح التطبيق ➔ ادخل على <strong>حسابي (Profile)</strong> ➔ اضغط على <strong>«امسح حسابي»</strong> وأكّد الحذف ليتم مسح حسابك وبياناتك السحابية والمحلية فوراً.</li>
           <li>
-            <strong>طلب الحذف عبر نموذج الويب:</strong> إذا حذفت التطبيق أو لم تستطع تسجيل الدخول، قدّم طلب حذف حسابك مباشرة عبر النموذج الرسمي وسيتم التحقق منه وحذف حسابك وكافة بياناتك الشخصية نهائياً خلال <strong>7 أيام</strong> كحد أقصى دون الاحتفاظ بأي بيانات:
+            <strong>طلب الحذف عبر نموذج الويب:</strong> إذا حذفت التطبيق أو لم تستطع تسجيل الدخول، قدّم طلب حذف حسابك مباشرة عبر النموذج الرسمي وسيتم التحقق منه وحذف حسابك وبيانات ملفك الشخصي نهائياً خلال <strong>7 أيام</strong> كحد أقصى:
             <br />
             <a href="https://forms.gle/BhSVMFCxzqRxHaBr9" target="_blank" rel="noopener noreferrer" class="form-btn">افتح نموذج حذف الحساب &larr;</a>
             <span class="form-link-row">الرابط المباشر: <a href="https://forms.gle/BhSVMFCxzqRxHaBr9" target="_blank" rel="noopener noreferrer">https://forms.gle/BhSVMFCxzqRxHaBr9</a></span>
